@@ -11,12 +11,6 @@ Due to the level of integration with Visual Studio, the automated testing of som
 
 - With no active profile, context menus should only show the link to the options page.
 
-## Create View
-
-- File is actually created.
-- If file already exists, original is unchanged if choose not to overwrite.
-- If file already exists, original is replaced if choose to overwrite.
-
 ## Copy to Clipboard
 
 - Check copying a **class** actually adds to the clipboard.
